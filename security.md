@@ -26,7 +26,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/cXcXBZzP5YENPZ7pM">
+  <a href="https://share.google/AD5yUplSUAh8Z6jO3">
     <img src="https://img.shields.io/badge/📖%20OPEN%20THE%20GUIDE-5B21B6?style=for-the-badge&logo=google&labelColor=1C1917&color=FB7185" alt="Open the Guide" />
   </a>
 </div>
@@ -186,7 +186,7 @@ Reorder and verify.
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/cXcXBZzP5YENPZ7pM">
+  <a href="https://share.google/AD5yUplSUAh8Z6jO3">
     <img src="https://img.shields.io/badge/🚀%20START%20THE%20GUIDE-5B21B6?style=for-the-badge&logo=google&labelColor=1C1917&color=FB7185" alt="Start the Guide" />
   </a>
 </div>
@@ -307,7 +307,7 @@ Yes — select and deselect patterns are included.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/cXcXBZzP5YENPZ7pM">
+  <a href="https://share.google/AD5yUplSUAh8Z6jO3">
     <img src="https://img.shields.io/badge/⬇️%20OPEN%20THE%20GUIDE-5B21B6?style=for-the-badge&logo=google&labelColor=1C1917&color=FB7185" alt="Open the Guide" />
   </a>
 </div>
